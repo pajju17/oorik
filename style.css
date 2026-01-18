@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f5f7;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    color: white;
+    padding: 50px 20px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 15px;
+}
+
+.cat {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    font-weight: bold;
+}
+
+.products {
+    padding: 40px 20px;
+}
+
+.product-card {
+    background: white;
+    width: 280px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.product-card span {
+    display: block;
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.payment {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.payment img {
+    width: 200px;
+    margin-top: 15px;
+}
+
+.order {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+form input, form textarea {
+    width: 90%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #27ae60;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
